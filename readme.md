@@ -94,6 +94,7 @@ contain some resources that are also present in more niche lists.
 - [Sketchboard.io](https://sketchboard.io/) - Collaborative sketchboarding.
 - [ERD Lab](https://www.erdlab.io/) - Free cloud based entity relationship diagram (ERD) tool made for developers.
 - [Pumler](https://pumler.com) - Real-time collaborative text-to-diagram editor for PlantUML, Mermaid, and Structurizr (C4), with browser-based PNG/SVG export.
+- [SystemBlocks](https://systemblocks.dev) - Open-source interactive system architecture whiteboard and 137 live packet-flow distributed systems and AI simulators with SVG/JSON export.
 
 ## Frameworks
 
