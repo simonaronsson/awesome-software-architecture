@@ -47,6 +47,7 @@ contain some resources that are also present in more niche lists.
 - [Feature Toggles](https://www.martinfowler.com/articles/feature-toggles.html) - Feature Toggles (often also refered to as Feature Flags) are a powerful technique, allowing teams to modify system behavior without changing code.
 - [Behavior Driven Development (BDD) and Functional Testing](https://medium.com/javascript-scene/behavior-driven-development-bdd-and-functional-testing-62084ad7f1f2) - BDD uses human-readable descriptions of software user requirements as the basis for software tests.
 - [N-tier architecture style](https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier) - Layers are a way to separate responsibilities and manage dependencies.
+- [Design Patterns, by Design Gurus](https://github.com/design-gurus/design-patterns) - The 22 Gang of Four patterns with runnable Java, Python, and TypeScript examples, plus 38 system design pattern pages, each with trade-offs and failure modes.
 
 ### Scalability and Resilience
 - [Circuit Breaker](https://martinfowler.com/bliki/CircuitBreaker.html) - Protecting failing resources to prevent cascading failures.
