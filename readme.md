@@ -94,6 +94,7 @@ contain some resources that are also present in more niche lists.
 - [Sketchboard.io](https://sketchboard.io/) - Collaborative sketchboarding.
 - [ERD Lab](https://www.erdlab.io/) - Free cloud based entity relationship diagram (ERD) tool made for developers.
 - [Pumler](https://pumler.com) - Real-time collaborative text-to-diagram editor for PlantUML, Mermaid, and Structurizr (C4), with browser-based PNG/SVG export.
+- [Archify](https://archify.si) - Open-source (Apache-2.0) interactive and editable architecture diagram skill and local analyzer for AI coding agents, generating standalone HTML diagrams, PR diffs, and architecture drift checks.
 
 ## Frameworks
 
